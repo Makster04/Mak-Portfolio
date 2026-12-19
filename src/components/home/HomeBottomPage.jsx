@@ -16,6 +16,7 @@ import certificate401 from "../../assets/certificate401.png";
 import certificate102 from "../../assets/certificate102.png";
 import certificateVisualizeData from "../../assets/certificateVisualizeData.png";
 import DataScienceCertificate from "../../assets/DataScienceCertificate.png";
+import certificateGWULLMs from "../../assets/certificateGWULLMs.webp";
 
 const resumeURL = "https://docs.google.com/document/d/1zGZE_JgCY5-dvttPWEx9Y05vyBPhV6_8VsdTzdvqBMo/edit?tab=t.0";
 
@@ -111,7 +112,18 @@ const HomeBottomPage = () => {
               <ul>
                 <li><span style={{ color: "BLACK", fontWeight: "bold" }}>Activities:</span> </li>
               </ul>
-              <li><span style={{ fontWeight: "bold" }}>N/A:</span> To be decided.</li>
+              <ul>
+                <li
+                  onMouseEnter={() => handleHoverCertificate(certificateGWULLMs)}
+                  onMouseLeave={handleLeaveCertificate}
+                  style={{ cursor: 'pointer', alignItems: 'center' }}
+                >
+                  <span style={{ color: "#4173a9", fontWeight: "bold", marginRight: '10px' }}>- Short Course Certificate in LLMs for Statisticians:</span>Foundations, Reasoning, and Agentic AI (Nov 2026)
+                  {hoveredCertificate === certificateGWULLMs && (
+                    <img src={certificateGWULLMs} alt="Certificate" className="certificate-image" />
+                  )}
+                </li>
+              </ul>
             </p>
           </VerticalTimelineElement>
 
