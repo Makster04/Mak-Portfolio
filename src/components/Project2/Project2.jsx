@@ -13,13 +13,18 @@ const linkIcons = {
 const ProjectCard = ({ project }) => {
   const [active, setActive] = useState(0);
   const image = project.images[active];
+  const hasImages = project.images.length > 0;
 
   return (
     <article className="ds-card">
       <div className="ds-media">
-        <a className="ds-stage" href={image.src} target="_blank" rel="noopener noreferrer" title="Open full-size image">
-          <img src={image.src} alt={image.alt} />
-        </a>
+        {hasImages ? (
+          <a className="ds-stage" href={image.src} target="_blank" rel="noopener noreferrer" title="Open full-size image">
+            <img src={image.src} alt={image.alt} />
+          </a>
+        ) : (
+          <div className="ds-stage ds-stage-empty">Key visuals coming soon</div>
+        )}
         {project.images.length > 1 && (
           <div className="ds-thumbs" role="group" aria-label={`${project.title} visuals`}>
             {project.images.map((thumb, index) => (

@@ -9,7 +9,7 @@ import NBAShapTradeValue from "../../assets/ds/nba_shap_trade_value.webp";
 
 const projectData2 = [
   {
-    title: "Economic Regime Radar",
+    title: "Economic Regime Radar: Macroeconomic Forecasting & Early-Warning System",
     badge: "Capstone Project",
     period: "Apr 2025",
     about: "Forecasting tool that predicts U.S. macroeconomic regimes using hybrid time-series models and SHAP interpretability.",
@@ -61,7 +61,7 @@ const projectData2 = [
     ],
   },
   {
-    title: "NBA Trade Analyzer",
+    title: "Data-Driven Trade Secrets: NBA Player Archetype Clustering & Trade Valuation",
     badge: "Phase 4 Project",
     period: "Mar 2025",
     about: "Machine learning project that evaluates NBA trade fairness by clustering players into archetypes and calculating interpretable trade value metrics.",
@@ -110,7 +110,7 @@ const projectData2 = [
     ],
   },
   {
-    title: "NBA Trade Market Dashboard",
+    title: "NBA Trade Markets: Team Trade & Salary-Cap Analytics Dashboard",
     badge: "Tableau Dashboard",
     period: "",
     about: "Interactive Tableau dashboard that benchmarks team trade positioning across player talent, contract efficiency, and financial flexibility.",
@@ -133,6 +133,38 @@ const projectData2 = [
         type: "dashboard",
         label: "View Live Dashboard",
         href: "https://public.tableau.com/app/profile/mak.trnka/viz/NBATradeMarkets/Dashboard2",
+      },
+    ],
+  },
+  {
+    title: "Real-Estate in Motion: Post-COVID U.S. Housing Market Analysis (Part #1)",
+    badge: "DATS 6101 Project 1",
+    period: "Fall 2026",
+    about: "Statistical analysis of Realtors.com MLS housing data for U.S. metro areas, testing how listing prices, pending ratios, price reductions, and seasonal listing counts changed from June 2023 to August 2026.",
+    role: "Team project with Mia Alecia Goins. Cleaned the data in R, engineered features, and ran the ANOVA, Tukey, and chi-square hypothesis tests behind four SMART questions.",
+    metrics: [
+      { value: "F = 29.8", label: "ANOVA on price growth across four metro size tiers (p = 3.77e-18)" },
+      { value: "+6.01% vs +2.78%", label: "Avg. price change in metros with rising vs falling pending ratio (p = 0.045)" },
+      { value: "925", label: "Metro areas analyzed, Realtors.com data from June 2017 to August 2026" },
+    ],
+    highlights: [
+      "Problem: how did the post-COVID housing market move across metro sizes, market heat, states, and seasons, and were those differences statistically real?",
+      "Approach: cleaned the raw Realtors.com metro data in R, added price-increase, state, month, and year fields, log-transformed skewed variables, then tested four SMART questions with ANOVA, Tukey post-hoc comparisons, and chi-square tests at alpha 0.05.",
+      "Result: price growth differed by metro size, with the largest metros rising significantly less than all three smaller tiers; metros with a rising pending ratio saw prices rise about twice as much, and 67.9% of them saw prices go up versus 55.5% of the rest.",
+      "Also found: average price-reduction share differed across the 925 metros (F = 26.2) and across states (F = 148), and monthly total listings varied across the year (F = 5.93, p = 9.8e-10).",
+    ],
+    tools: ["R", "R Markdown", "ANOVA", "Tukey HSD", "Chi-square", "ggplot2"],
+    images: [],
+    links: [
+      {
+        type: "notebook",
+        label: "R Markdown Analysis",
+        href: "https://github.com/Makster04/DATS6101_Project1/blob/main/Project_1_Live_Markdown.Rmd",
+      },
+      {
+        type: "github",
+        label: "GitHub Repo",
+        href: "https://github.com/Makster04/DATS6101_Project1",
       },
     ],
   },
