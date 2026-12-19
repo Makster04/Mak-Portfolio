@@ -6,6 +6,10 @@ import ProphetJobs from "../../assets/ds/prophet_jobs_forecast.webp";
 import RegimeForecast from "../../assets/ds/regime_forecast_summary.webp";
 import NBATradeScenario from "../../assets/ds/nba_trade_scenario.webp";
 import NBAShapTradeValue from "../../assets/ds/nba_shap_trade_value.webp";
+import HousingTierPriceChange from "../../assets/ds/housing_tier_price_change.webp";
+import HousingPendingDirection from "../../assets/ds/housing_pending_price_direction.webp";
+import HousingPendingBoxplot from "../../assets/ds/housing_pending_boxplot.webp";
+import HousingTierQQ from "../../assets/ds/housing_tier_qq_plots.webp";
 
 const projectData2 = [
   {
@@ -154,7 +158,24 @@ const projectData2 = [
       "Also found: average price-reduction share differed across the 925 metros (F = 26.2) and across states (F = 148), and monthly total listings varied across the year (F = 5.93, p = 9.8e-10).",
     ],
     tools: ["R", "R Markdown", "ANOVA", "Tukey HSD", "Chi-square", "ggplot2"],
-    images: [],
+    images: [
+      {
+        src: HousingTierPriceChange,
+        alt: "Bar chart of average percent change in median listing price by metro-size tier: Tier 1 -3.53%, Tier 2 3.59%, Tier 3 5.57%, Tier 4 8.42%",
+      },
+      {
+        src: HousingPendingDirection,
+        alt: "Stacked bars: 67.9% of metros with a rising pending ratio saw prices increase versus 55.5% of metros with a falling pending ratio",
+      },
+      {
+        src: HousingPendingBoxplot,
+        alt: "Boxplot of log listing-price change for metros with increased versus decreased pending ratio",
+      },
+      {
+        src: HousingTierQQ,
+        alt: "Q-Q plots of log listing-price change for each of the four metro-size tiers",
+      },
+    ],
     links: [
       {
         type: "notebook",
