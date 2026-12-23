@@ -153,6 +153,9 @@
 /* Highlight for read paper link, pinned to the bottom of the card */
 .policy-read-more {
   margin: auto 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
 }
 
 .policy-read-more a {

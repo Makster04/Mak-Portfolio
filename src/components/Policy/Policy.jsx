@@ -39,7 +39,12 @@ const Policy = () => {
                     ))}
                   </ul>
                   <p className="policy-read-more">
-                    <a href={data.paperLink} target="_blank" rel="noopener noreferrer">Read Paper (PDF)</a>
+                    {data.paperLink && (
+                      <a href={data.paperLink} target="_blank" rel="noopener noreferrer">Read Paper (PDF)</a>
+                    )}
+                    {data.researchLink && (
+                      <a href={data.researchLink} target="_blank" rel="noopener noreferrer">Research Paper</a>
+                    )}
                   </p>
                 </div>
               </article>
