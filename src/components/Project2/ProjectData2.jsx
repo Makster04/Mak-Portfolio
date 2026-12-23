@@ -18,6 +18,10 @@ import HousingMarketShift from "../../assets/ds/housing_market_shift_2022_2025.w
 import HousingSqftPriceGrowth from "../../assets/ds/housing_sqft_price_growth.webp";
 import HousingIncomeByHomeSize from "../../assets/ds/housing_income_by_home_size.webp";
 import HousingPriceIncreaseTree from "../../assets/ds/housing_price_increase_tree.webp";
+import ExportsEntryRate from "../../assets/ds/exports_entry_rate_by_cutoff.webp";
+import ExportsConfusion from "../../assets/ds/exports_confusion_matrices.webp";
+import ExportsShortlist from "../../assets/ds/exports_equal_shortlist.webp";
+import ExportsFeatureImportance from "../../assets/ds/exports_feature_importance.webp";
 
 const projectData2 = [
   {
@@ -291,6 +295,60 @@ const projectData2 = [
         type: "github",
         label: "GitHub Repo",
         href: "https://github.com/Makster04/DATS6101_Project1",
+      },
+    ],
+  },
+  {
+    title: "Forecasting the Next Breakout Exports: Predictive Analytics & Classification",
+    badge: "DATS 6103 Final Project",
+    period: "Fall 2026",
+    about: "Machine-learning forecast of which commodities will break into a country's top 10% of exports the next year, built from UN Global Commodity Trade Statistics for 100 reporting countries (2003 to 2016) to help export-promotion agencies and development banks build a watchlist.",
+    role: "Team project with Galileo Frank Perricone and Miguel Sanchez Zanella. Co-built the logistic regression and random forest pipeline in Python, compared both against a one-below-the-cutoff rule, and co-presented the results.",
+    metrics: [
+      { value: "42.8%", label: "Next-year entry rate for products ranked just below the top-10% cutoff, vs 1.6% overall" },
+      { value: "0.192", label: "Random forest F1 on 2013 to 2016 test years (logistic regression 0.181; cutoff rule 0.073)" },
+      { value: "42 vs 27", label: "Breakouts found in an equal 92-product 2016 shortlist: cutoff rule vs random forest" },
+    ],
+    highlights: [
+      "Problem: export-promotion agencies and market-research teams have limited time to investigate products, and current rankings only show existing leaders. Which products now outside a country's top 10% of exports by value will enter it next year?",
+      "Approach: built 660,438 country-commodity modeling rows from 1.7M export records, using only information available before the outcome year (value and weight shares, growth, and commodity category). Trained through 2010, validated on 2011 to 2012, and tested on 2013 to 2016.",
+      "Result: both logistic regression and a random forest beat the majority-class and cutoff baselines on F1 in every test year (ROC AUC 0.863 and 0.872), and a product's current share of national export value was the strongest signal while recent growth added little.",
+      "Takeaway: models suit broad screening (the forest flagged 324 of 2,498 products to catch the 2016 entrants), but with a small review budget the cutoff rule finds more breakouts. Predicted probabilities are uncalibrated and the results are associations, not causal.",
+    ],
+    tools: ["Python", "scikit-learn", "Logistic regression", "Random forest", "pandas", "Jupyter"],
+    images: [
+      {
+        src: ExportsEntryRate,
+        alt: "Bar chart of next-year entry rate by distance below the top-10% cutoff: 42.8% for one rank below, falling to 0.4% for more than 100 ranks below",
+      },
+      {
+        src: ExportsConfusion,
+        alt: "Confusion matrices for logistic regression and random forest on 2013 to 2016 test years: logistic caught 37.4% of entrants, random forest 32.1%",
+      },
+      {
+        src: ExportsShortlist,
+        alt: "Bar chart of actual breakouts found in an equal 92-product 2016 shortlist: closest to cutoff 42, random forest 27, logistic regression 17",
+      },
+      {
+        src: ExportsFeatureImportance,
+        alt: "Logistic regression coefficients and random forest feature importance; current value share is the strongest predictor in both",
+      },
+    ],
+    links: [
+      {
+        type: "notebook",
+        label: "Summary Paper (HTML)",
+        href: "https://htmlpreview.github.io/?https://github.com/Makster04/DATS6103_PROJECT/blob/main/breakout-exports-report.html",
+      },
+      {
+        type: "presentation",
+        label: "Summary Paper (PDF)",
+        href: "https://github.com/Makster04/DATS6103_PROJECT/blob/main/Final_Project_%20DATS%206103.pdf?raw=1",
+      },
+      {
+        type: "github",
+        label: "GitHub Repo",
+        href: "https://github.com/Makster04/DATS6103_PROJECT",
       },
     ],
   },
