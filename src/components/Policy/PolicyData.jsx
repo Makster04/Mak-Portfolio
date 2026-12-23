@@ -45,20 +45,6 @@ const policyData = [
     researchLink: "https://drive.google.com/file/d/18rUiGz6rVzj8cark9YDGJHTHfoPKw8cE/view?usp=sharing",
   },
   {
-    title: "Croatia Migration Policy Brief: Border Management & EU Funding",
-    group: "Model EU & Model UN",
-    forum: "Model EU",
-    context: "Policy brief",
-    date: "Jun 2021",
-    about: "Examines Croatia's emigration and population loss alongside its border-management and asylum challenges, and compares three approaches.",
-    highlights: [
-      "Analyzed Croatia's 2015–2021 emigration and population loss (4.26 per 1,000 citizens), with surveys citing poor socioeconomic development (65%) and corruption (53%) as main drivers.",
-      "Compared three border-management and asylum approaches, recommending doubling Croatia's AMIF allocation (€108M to €216M) and adding €200M ESF+ allocation.",
-    ],
-    tags: ["Migration", "Asylum Policy", "Border Management", "EU Funding"],
-    researchLink: "https://drive.google.com/file/d/18rUiGz6rVzj8cark9YDGJHTHfoPKw8cE/view?usp=sharing",
-  },
-  {
     title: "Croatia Defense Policy Brief: Military Modernization & EU Funding",
     group: "Model EU & Model UN",
     forum: "Model EU",
