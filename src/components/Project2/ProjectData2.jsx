@@ -10,8 +10,10 @@ import HousingTierPriceChange from "../../assets/ds/housing_tier_price_change.we
 import HousingPendingDirection from "../../assets/ds/housing_pending_price_direction.webp";
 import HousingPendingBoxplot from "../../assets/ds/housing_pending_boxplot.webp";
 import HousingTierQQ from "../../assets/ds/housing_tier_qq_plots.webp";
+import HousingMarketShift from "../../assets/ds/housing_market_shift_2022_2025.webp";
 import HousingSqftPriceGrowth from "../../assets/ds/housing_sqft_price_growth.webp";
 import HousingIncomeByHomeSize from "../../assets/ds/housing_income_by_home_size.webp";
+import HousingPriceIncreaseTree from "../../assets/ds/housing_price_increase_tree.webp";
 
 const projectData2 = [
   {
@@ -211,12 +213,20 @@ const projectData2 = [
     tools: ["R", "R Markdown", "Linear regression", "Logistic regression", "Decision trees (rpart)", "caret", "ggplot2"],
     images: [
       {
+        src: HousingMarketShift,
+        alt: "Bar charts comparing median listing price, square footage, pending ratio, and real household income across matched metros in June 2022 and June 2025",
+      },
+      {
         src: HousingSqftPriceGrowth,
-        alt: "Scatterplot of square-footage growth against listing-price growth by metro, with an upward trend line",
+        alt: "Scatterplot of annual square-footage growth against annual listing-price growth by metro, with an upward trend line",
       },
       {
         src: HousingIncomeByHomeSize,
-        alt: "Heatmap of the share of metros in each household-income tier for each home-size tier",
+        alt: "Heatmap of the share of metros in each household-income tier for each square-footage tier",
+      },
+      {
+        src: HousingPriceIncreaseTree,
+        alt: "Decision tree predicting whether a metro has a price increase, splitting on total listing count and renter-occupied household size",
       },
     ],
     links: [
