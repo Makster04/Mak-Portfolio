@@ -42,6 +42,7 @@ const policyData = [
     ],
     tags: ["Migration", "Asylum Policy", "Border Management", "EU Funding"],
     paperLink: "/papers/MODEL_EU_CroatiaImmigration.pdf",
+    researchLink: "https://drive.google.com/file/d/18rUiGz6rVzj8cark9YDGJHTHfoPKw8cE/view?usp=sharing",
   },
   {
     title: "Croatia Migration Policy Brief: Border Management & EU Funding",
