@@ -182,7 +182,7 @@ const projectData2 = [
       {
         type: "notebook",
         label: "R Markdown Analysis",
-        href: "https://github.com/Makster04/DATS6101_Project1/blob/main/Project_1_Live_Markdown.Rmd",
+        href: "https://github.com/Makster04/DATS6101_Project1/blob/main/Project_1_RMarkdown.Rmd",
       },
       {
         type: "github",
