@@ -10,6 +10,8 @@ import HousingTierPriceChange from "../../assets/ds/housing_tier_price_change.we
 import HousingPendingDirection from "../../assets/ds/housing_pending_price_direction.webp";
 import HousingPendingBoxplot from "../../assets/ds/housing_pending_boxplot.webp";
 import HousingTierQQ from "../../assets/ds/housing_tier_qq_plots.webp";
+import HousingSqftPriceGrowth from "../../assets/ds/housing_sqft_price_growth.webp";
+import HousingIncomeByHomeSize from "../../assets/ds/housing_income_by_home_size.webp";
 
 const projectData2 = [
   {
@@ -181,6 +183,52 @@ const projectData2 = [
         type: "notebook",
         label: "R Markdown Analysis",
         href: "https://github.com/Makster04/DATS6101_Project1/blob/main/Project_1_Live_Markdown.Rmd",
+      },
+      {
+        type: "github",
+        label: "GitHub Repo",
+        href: "https://github.com/Makster04/DATS6101_Project1",
+      },
+    ],
+  },
+  {
+    title: "Real-Estate in Motion: Post-COVID U.S. Housing Market Analysis (Part #2)",
+    badge: "DATS 6101 Project 2",
+    period: "Fall 2026",
+    about: "Regression and classification models that join Realtor.com metro listings with U.S. Census income and household-size data to find what is linked to listing-price growth, price cuts, and price increases across metro areas.",
+    role: "Team project with Mia Alecia Goins. Built and compared the linear regression, logistic regression, and decision-tree models in R and co-wrote the summary paper.",
+    metrics: [
+      { value: "+0.87 pts", label: "Price growth per extra point of yearly square-footage growth (Jun 2022 to Jun 2025)" },
+      { value: "86%", label: "Decision-tree test accuracy predicting price increases, vs 81% for always guessing increase" },
+      { value: "V = 0.19", label: "Cramér's V between home size and income tier: a real but weak link" },
+    ],
+    highlights: [
+      "Problem: after Part 1 showed prices moved differently by metro, which housing and household factors are actually linked to listing-price growth, price cuts, and price increases?",
+      "Approach: joined Realtor.com listings with Census ACS median household income (inflation-adjusted with the CPI) and household size, then ran multiple linear regression, a regression tree, a chi-square test, multinomial logistic regression, and classification trees.",
+      "Result: square-footage growth had the strongest link to price growth, while real income growth was not significant (p = 0.58). Home size alone placed a metro in its income tier 38% of the time versus 29% for a baseline.",
+      "Price cuts and increases: active listing count had the strongest link to price-reduction share, and higher-income metros had slightly fewer cuts, though the model explains only about 5% of the variation. The best logistic model reached an ROC AUC of 0.904, and the full tree caught 95% of price increases but often missed the cases without one.",
+    ],
+    tools: ["R", "R Markdown", "Linear regression", "Logistic regression", "Decision trees (rpart)", "caret", "ggplot2"],
+    images: [
+      {
+        src: HousingSqftPriceGrowth,
+        alt: "Scatterplot of square-footage growth against listing-price growth by metro, with an upward trend line",
+      },
+      {
+        src: HousingIncomeByHomeSize,
+        alt: "Heatmap of the share of metros in each household-income tier for each home-size tier",
+      },
+    ],
+    links: [
+      {
+        type: "notebook",
+        label: "Summary Paper (HTML)",
+        href: "https://makster04.github.io/DATS6101_Project1/Project_2_Summary_Paper.html",
+      },
+      {
+        type: "presentation",
+        label: "Summary Paper (PDF)",
+        href: "https://github.com/Makster04/DATS6101_Project1/blob/main/Project_2_Summary_Paper.pdf?raw=1",
       },
       {
         type: "github",
