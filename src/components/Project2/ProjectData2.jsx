@@ -6,6 +6,10 @@ import ProphetJobs from "../../assets/ds/prophet_jobs_forecast.webp";
 import RegimeForecast from "../../assets/ds/regime_forecast_summary.webp";
 import NBATradeScenario from "../../assets/ds/nba_trade_scenario.webp";
 import NBAShapTradeValue from "../../assets/ds/nba_shap_trade_value.webp";
+import CouchbaseProcess from "../../assets/ds/couchbase_process_diagram.webp";
+import CouchbaseArchitecture from "../../assets/ds/couchbase_data_architecture.webp";
+import CouchbaseTailscale from "../../assets/ds/couchbase_tailscale_challenge.webp";
+import CouchbaseVsMySQL from "../../assets/ds/couchbase_vs_mysql.webp";
 import HousingTierPriceChange from "../../assets/ds/housing_tier_price_change.webp";
 import HousingPendingDirection from "../../assets/ds/housing_pending_price_direction.webp";
 import HousingPendingBoxplot from "../../assets/ds/housing_pending_boxplot.webp";
@@ -147,6 +151,44 @@ const projectData2 = [
         href: "https://public.tableau.com/app/profile/mak.trnka/viz/NBATradeMarkets/Dashboard2",
       },
     ],
+  },
+  {
+    title: "The Talent Database: Using Couchbase to Find Recruitment Leads",
+    badge: "DATS 6102 Couchbase Project",
+    period: "Fall 2026",
+    about: "NoSQL recruitment-lead database in Couchbase that stores 400 synthetic LinkedIn-style candidate profiles and 1,000 company records as JSON documents, queried with SQL++ so recruiters can find matching candidates faster.",
+    role: "Group 3 team project with Galileo Perricone, Arpita Gonnade, Constantine Zhang, and Alexei Kiliakov. Contributed to the Couchbase data model, SQL++ recruitment queries, and the slide deck.",
+    metrics: [
+      { value: "1,400", label: "JSON documents in two Couchbase collections (1,000 companies, 400 profiles)" },
+      { value: "216", label: "Candidates with at least two employers and two distinct roles" },
+      { value: "149", label: "Candidates ranked by how many of four company skill keywords they match" },
+    ],
+    highlights: [
+      "Problem: staffing agencies and recruiters spend too much time searching for candidates who match a hiring need, so the goal was a database that surfaces recruitment leads faster.",
+      "Approach: started from the Kaggle LinkedIn Professional Profiles dataset, used the Python Faker library to replace personally identifiable information with 400 synthetic profiles, and loaded them with 1,000 company records into a Couchbase bucket (scope LinkedIn_datafinal). Teammates shared one database over a private Tailscale network.",
+      "Queries: four SQL++ recruiter scenarios found candidates with varied work history (216 profiles), ranked the most active LinkedIn posters (184 with at least one post), shortlisted 9 candidates matching three or more skill keywords from OptiMetrics' profile, and ranked 149 candidates by match percentage with their missing skills.",
+      "Comparison: weighed Couchbase against MySQL and MongoDB. Couchbase added fields without schema changes and returned a profile with its embedded work history in one lookup, while MySQL needs a column and a join. AI tools were used only to troubleshoot the Tailscale setup.",
+    ],
+    tools: ["Couchbase", "SQL++", "NoSQL", "Python", "Faker", "Tailscale", "JSON"],
+    images: [
+      {
+        src: CouchbaseProcess,
+        alt: "Process diagram: Kaggle people and company CSVs become 400 synthetic profiles and 1,000 company records, loaded into Couchbase and queried with SQL++",
+      },
+      {
+        src: CouchbaseArchitecture,
+        alt: "Couchbase data architecture: bucket_project, scope LinkedIn_datafinal, with company_information (1,000 documents) and people_profiles (400 documents) collections",
+      },
+      {
+        src: CouchbaseTailscale,
+        alt: "Challenge and solution slide: sharing the database across team networks was solved with a private Tailscale network",
+      },
+      {
+        src: CouchbaseVsMySQL,
+        alt: "Comparison table of Couchbase NoSQL versus MySQL for adding fields, profile lookups, resume search, and query language",
+      },
+    ],
+    links: [],
   },
   {
     title: "Real-Estate in Motion: Post-COVID U.S. Housing Market Analysis (Part #1)",
