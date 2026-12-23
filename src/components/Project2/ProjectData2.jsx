@@ -257,7 +257,7 @@ const projectData2 = [
     ],
   },
   {
-    title: "Breakout Export Radar: Forecasting Emerging Commodity Exports",
+    title: "Forecasting the Next Breakout Exports: Predictive Analytics & Classification",
     badge: "DATS 6103 Final Project",
     period: "Fall 2026",
     about: "Machine-learning forecast of which commodities will break into a country's top 10% of exports the next year, built from UN Global Commodity Trade Statistics for 100 reporting countries (2003 to 2016) to help export-promotion agencies and development banks build a watchlist.",
