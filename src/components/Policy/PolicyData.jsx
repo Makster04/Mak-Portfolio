@@ -130,7 +130,7 @@ const policyData = [
     ],
     tags: ["International Criminal Court", "Rome Statute", "International Law", "UN Security Council"],
     paperLink: "/papers/Reforming_ICC.pdf",
-    researchLink: "https://drive.google.com/file/d/1MFIM9vTODoadjuimjS88DIKhROexKnRG/view?usp=sharing",
+    researchLink: "https://drive.google.com/file/d/1MFIM9vTODoadjimuS88wDIKhROexKnRG/view?usp=sharing",
   },
   {
     title: "UN Security Council Reform: Voting & Veto Practices",
